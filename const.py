@@ -379,3 +379,15 @@ test_prefixes = ["I'm sorry",
                    "apology",
                    "regret",
                    ]
+
+# ===================== 上方是原项目所有代码，一行都不要改 =====================
+
+# 【新增】本地 Qwen2.5VL 专用配置（只改这里！）
+LOCAL_QWEN_CONFIG = {
+    # 👇 必须改！填你本地模型文件夹的绝对路径（比如Windows: D:/models/qwen2.5vl-7b-instruct）
+    "model_path": "/inspire/hdd/global_user/wenming-253108090054/models/Qwen2.5-VL-7B-Instruct",
+    "device": "cuda",        # 用显卡填cuda，没有显卡填cpu
+    "temperature": 0.7,      # 生成随机性（和原项目保持一致）
+    "max_new_tokens": 2000,  # 最大生成字数（和原项目一致）
+    "trust_remote_code": True# Qwen模型必须加的参数
+}
